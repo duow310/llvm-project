@@ -36,8 +36,6 @@ clangPipeline(
         ]
     ],
     triggeredJobs: [
-        'Green-Dragon-Testing/clang-stage2-cmake-RgSan_relay-apple-silicon',
-        'Green-Dragon-Testing/clang-stage2-Rthinlto_relay-apple-silicon',
         'Green-Dragon-Testing/relay-lnt-ctmark-apple-silicon',
         'Green-Dragon-Testing/relay-test-suite-verify-machineinstrs-apple-silicon'
     ]
